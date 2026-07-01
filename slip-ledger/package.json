@@ -1,0 +1,21 @@
+{
+  "name": "slip-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CLI that extracts structured transaction data from payment slip screenshots using Claude vision and writes a CSV ledger.",
+  "bin": {
+    "slip-ledger": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.109.0",
+    "commander": "^15.0.0",
+    "sharp": "^0.35.2"
+  }
+}
